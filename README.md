@@ -12,7 +12,7 @@ Since then I have architected two greenfield products from zero to working MVP: 
 platform designed to PCI DSS principles, and a B2B courier dispatch platform deliberately kept
 outside PCI scope. Today I build payment APIs in Go for a payment provider.
 
-8+ years in software engineering, the last 3+ in production Go. **Most of that work lives in private
+9 years in software engineering, the last 4 in Go. **Most of that work lives in private
 company repositories**, so what is public here is side projects rather than the systems described
 above.
 
